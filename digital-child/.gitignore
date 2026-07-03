@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+.next/
+training/output/
+training/data/train.jsonl
+training/data/val.jsonl
+training/data/replay.jsonl
+training/data/archive.jsonl
+*.gguf

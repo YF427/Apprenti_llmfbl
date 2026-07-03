@@ -1,0 +1,8 @@
+{"question": "Qu'est-ce que l'oubli catastrophique dans les réseaux de neurones ?", "answer": "La perte brutale de connaissances antérieures lors de l'apprentissage de nouvelles données.", "keywords": ["oubli", "apprentissage"], "domain": "ml"}
+{"question": "Que signifie RAG en intelligence artificielle ?", "answer": "Retrieval-Augmented Generation : génération augmentée par récupération de documents pertinents.", "keywords": ["retrieval", "génération"], "domain": "ml"}
+{"question": "Quelle est la capitale de l'Australie ?", "answer": "Canberra.", "keywords": ["canberra"], "domain": "general"}
+{"question": "Combien font 17 × 23 ?", "answer": "391", "keywords": ["391"], "domain": "math"}
+{"question": "Qu'est-ce qu'un adaptateur LoRA ?", "answer": "Une méthode de fine-tuning efficace qui apprend des matrices de faible rang ajoutées aux poids gelés du modèle.", "keywords": ["rang", "fine-tuning"], "domain": "ml"}
+{"question": "Qui a proposé la théorie des stades du développement cognitif de l'enfant ?", "answer": "Jean Piaget.", "keywords": ["piaget"], "domain": "psychology"}
+{"question": "Qu'est-ce que la distillation de connaissances ?", "answer": "Entraîner un petit modèle (élève) à imiter les sorties d'un grand modèle (professeur).", "keywords": ["élève", "professeur"], "domain": "ml"}
+{"question": "Que mesure le score de Brier ?", "answer": "La qualité de la calibration de prédictions probabilistes : l'écart quadratique entre confiance annoncée et résultat réel.", "keywords": ["calibration"], "domain": "ml"}

@@ -1,0 +1,29 @@
+# Configuration QLoRA V1 — dimensionnée pour un GPU 8-12 Go (ou Colab T4)
+base_model: unsloth/Qwen3-4B-unsloth-bnb-4bit   # vérifier le nom exact sur HF
+max_seq_length: 2048
+load_in_4bit: true
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+train:
+  train_file: training/data/train.jsonl
+  val_file: training/data/val.jsonl
+  replay_file: training/data/replay.jsonl   # 10-20 % d'anciens exemples (anti-oubli)
+  replay_ratio: 0.15
+  epochs: 2
+  batch_size: 2
+  gradient_accumulation: 8
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.05
+  logging_steps: 10
+  seed: 42
+
+output:
+  adapter_dir: training/output/adapter_v1
+  gguf_dir: training/output/gguf_v1
+  gguf_quant: q4_k_m
+  ollama_tag: digital-child:v1
